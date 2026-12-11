@@ -1,0 +1,38 @@
+{
+  "name": "@shelamkoff/rector-renderer-raw",
+  "version": "2.0.1",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES.txt"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shelamkoff/rector-renderer-raw.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "description": "Rector raw read-only renderer",
+  "exports": {
+    ".": {
+      "types": "./src/renderer/renderers/raw/index.d.ts",
+      "import": "./src/renderer/renderers/raw/index.js"
+    },
+    "./styles.css": "./src/styles/renderers/raw.css"
+  },
+  "dependencies": {
+    "@shelamkoff/rector-model": "2.0.1",
+    "dompurify": "3.4.17"
+  }
+}
