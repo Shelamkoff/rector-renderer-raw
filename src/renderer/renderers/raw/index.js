@@ -6,8 +6,8 @@ import { localeText } from '../locale.js'
 /**
  * Raw HTML block renderer
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} _locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').RawBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} _locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').RawBlock>}
  */
 export function createRawRenderer(classPrefix, _locale) {
   /** @type {WeakMap<HTMLElement, {destroy():void}>} */
@@ -18,8 +18,8 @@ export function createRawRenderer(classPrefix, _locale) {
     styles: [],
 
     /**
-     * @param {import('../../../shared/blockDataTypes.js').RawBlock} block
-     * @param {import('../../runtimeTypes.js').InlineParser} _parseInline
+     * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').RawBlock} block
+     * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} _parseInline
      * @returns {HTMLElement}
      */
     render(block, _parseInline, context = { ownerDocument: globalThis.document }) {
